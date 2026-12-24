@@ -1,4 +1,3 @@
 <resources>
-    <!-- CAMBIA AQUI LA DIRECCION DE TU PAGINA -->
-    <string name="url">https://example.com</string>
+    <string name="url">https://cineflix.click</string>
 </resources>
